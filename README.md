@@ -21,11 +21,9 @@
 
 ## Understand the system, do the work, get the output
 
-I learn best by getting my hands directly into a system. That loop started typing BASIC on a **Commodore 64** just to coax a chirpy sound effect out of it, and compounded from there through scripting, home automation, dev boards, 3D printing, and keeping real infrastructure humming.
+I generally learn best when I get my hands directly into a system and get to understand how it works. Most of what I build lives at the intersection of **agentic AI orchestration** (self-correcting multi-agent workflows and harnesses), **hardware reclaiming** (giving retired or generally not in use gear a second life), and **local-first apps** that run on hardware I control without mandatory cloud subscriptions. Automate the mundane, stabilize the chaotic, and build things that work the way I would like them to.
 
-Most of what I build lives at the intersection of **agentic AI orchestration** (self-correcting multi-agent workflows and harnesses), **hardware reclaiming** (giving retired enterprise gear and ESP32 microcontrollers a second life), and **local-first apps** that run on hardware I control without mandatory cloud subscriptions. Automate the mundane, stabilize the chaotic, and build things that actually work.
-
-> **Focus:** Agentic Systems · Hardware Reclaiming · Local-First Tools · The Fixer Mindset
+> **Focus:** Agentic Systems · Hardware Fuckery · Local-First Tools · The Fixer Mindset
 > *tldr; I make tech go brrrr*
 
 ---
