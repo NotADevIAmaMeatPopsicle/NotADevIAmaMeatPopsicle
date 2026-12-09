@@ -12,7 +12,7 @@
   <a href="https://notadeviamameatpopsicle.github.io/Solstice-Pod-Hub/"><img src="https://img.shields.io/badge/Solstice_Pod_Hub-Live_Site-2f6f55?style=for-the-badge" alt="Solstice Pod Hub"></a>
   <a href="https://github.com/NotADevIAmaMeatPopsicle/Pod-Patcher/releases/latest"><img src="https://img.shields.io/badge/Pod_Patcher-v0.2.2-a35d14?style=for-the-badge&logo=rust&logoColor=white" alt="Pod Patcher"></a>
   <a href="https://github.com/NotADevIAmaMeatPopsicle/Echo-Assistant"><img src="https://img.shields.io/badge/Echo_Assistant-ESP32--S3-2f6f55?style=for-the-badge" alt="Echo Assistant"></a>
-  <a href="https://github.com/NotADevIAmaMeatPopsicle/Quack-Harness"><img src="https://img.shields.io/badge/Quack_Harness-Agent_Ops-33413c?style=for-the-badge" alt="Quack Harness"></a>
+  <a href="https://github.com/NotADevIAmaMeatPopsicle/YouAndEye"><img src="https://img.shields.io/badge/YouAndEye-ESP32_MCP-2b5f8a?style=for-the-badge" alt="YouAndEye"></a>
 </p>
 
 </div>
@@ -32,14 +32,6 @@ Most of what I build lives at the intersection of **agentic AI orchestration** (
 
 ## Featured Projects
 
-### Agentic Systems & Document Pipelines
-
-| Project | Stack | What it does |
-| --- | --- | --- |
-| **[Quack-Harness](https://github.com/NotADevIAmaMeatPopsicle/Quack-Harness)** | `TypeScript` · `SQLite` · `React` | Codebase-agnostic control plane for planning, dispatching, reviewing, and verifying coding-agent work in isolated Git worktrees with deterministic safety floors. |
-| **[Atlas (`atlas-a-vibe-coder-resource`)](https://github.com/NotADevIAmaMeatPopsicle/atlas-a-vibe-coder-resource)** | `TypeScript` | Local-first static JS/TS codebase analyzer producing deterministic evidence maps, contract diffs, and self-contained offline viewers without executing the repo. |
-| **[DTAT-OCR](https://github.com/NotADevIAmaMeatPopsicle/DTAT-OCR)** | `Python` · `FastAPI` | "Ducktape and Twine OCR": self-hosted PDF, Word, Excel, CSV, and image pipeline pairing native extraction with local LightOnOCR or optional cloud OCR fallback. |
-
 ### Hardware Reclaiming & Physical AI
 
 | Project | Stack | What it does |
@@ -48,11 +40,12 @@ Most of what I build lives at the intersection of **agentic AI orchestration** (
 | **[Echo-Assistant](https://github.com/NotADevIAmaMeatPopsicle/Echo-Assistant)** | `C` · `ESP32-S3` · `Raspberry Pi 4B` | Open-source round AMOLED smart speaker and touchscreen smart display with local speech, Home Assistant control, Spotify Connect, and a shared web workspace. |
 | **[YouAndEye](https://github.com/NotADevIAmaMeatPopsicle/YouAndEye)** | `ESP32` · `Python` · `MCP` | Dual-controller DIY physical face (IPS eyes + round AMOLED/OLED mouth) with a local MCP interface so AI agents can express real-time hardware states. |
 
-### Local-First Apps
+### Local-First Apps & Document Tools
 
 | Project | Stack | What it does |
 | --- | --- | --- |
 | **[Open-Choice-Reader](https://github.com/NotADevIAmaMeatPopsicle/Open-Choice-Reader)** | `Python` · `Piper` · `Kokoro` · `Qwen` | Self-hosted document and e-book library with browser reading, local read-aloud TTS, and chapter-split WAV audiobook export. |
+| **[DTAT-OCR](https://github.com/NotADevIAmaMeatPopsicle/DTAT-OCR)** | `Python` · `FastAPI` | "Ducktape and Twine OCR": self-hosted PDF, Word, Excel, CSV, and image pipeline pairing native extraction with local LightOnOCR or optional cloud OCR fallback. |
 | **[Atelier](https://github.com/NotADevIAmaMeatPopsicle/Atelier)** | `Python` · `FastAPI` | Open-source catalogue raisonne, provenance and exhibition research workspace, and display mode for organizing artwork collections. |
 
 ---
