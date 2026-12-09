@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 260" width="1120" height="260" role="img" aria-label="NotADevIAmaMeatPopsicle: Agentic Systems, Hardware Reclaiming, and Local-First Software">
+  <defs>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#d8d0c0" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f4ee"/>
+      <stop offset="100%" stop-color="#f0ebe1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Frame -->
+  <rect x="1" y="1" width="1118" height="258" rx="16" fill="url(#bg-light)" stroke="#ddd6c8" stroke-width="2"/>
+  <rect x="2" y="2" width="1116" height="256" rx="15" fill="url(#grid-light)"/>
+
+  <!-- Right-side PCB Trace Artwork (x >= 725) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subtle divider vertical bus -->
+    <line x1="716" y1="26" x2="716" y2="234" stroke="#ddd6c8" stroke-width="1.5" stroke-dasharray="4 6"/>
+
+    <!-- Top copper / amber traces -->
+    <polyline points="738,44 794,44 818,68 914,68" stroke="#a35d14" stroke-width="2.2" opacity="0.72"/>
+    <polyline points="738,56 786,56 812,82 882,82 898,98" stroke="#a35d14" stroke-width="1.6" opacity="0.5"/>
+
+    <!-- Left-entering moss bus to IC -->
+    <polyline points="738,116 832,116 846,130 886,130" stroke="#2f6f55" stroke-width="2.5"/>
+    <polyline points="738,132 820,132 838,150 886,150" stroke="#2f6f55" stroke-width="2.5"/>
+    <polyline points="738,148 808,148 828,168 886,168" stroke="#2b5f8a" stroke-width="2.2"/>
+
+    <!-- Right exit traces to plated vias -->
+    <polyline points="1014,126 1052,126 1072,106 1094,106" stroke="#2f6f55" stroke-width="2.5"/>
+    <polyline points="1014,146 1084,146" stroke="#2b5f8a" stroke-width="2.2"/>
+    <polyline points="1014,166 1048,166 1068,186 1094,186" stroke="#a35d14" stroke-width="2.2"/>
+
+    <!-- Bottom Silkscreen / trace path -->
+    <polyline points="738,216 810,216 834,192 886,192" stroke="#2b5f8a" stroke-width="1.8" opacity="0.7"/>
+  </g>
+
+  <!-- Plated Through-Hole Vias -->
+  <g stroke-width="2">
+    <circle cx="738" cy="44" r="4.2" fill="#f7f4ee" stroke="#a35d14"/>
+    <circle cx="914" cy="68" r="4.2" fill="#f7f4ee" stroke="#a35d14"/>
+    <circle cx="738" cy="116" r="4.2" fill="#f7f4ee" stroke="#2f6f55"/>
+    <circle cx="738" cy="132" r="4.2" fill="#f7f4ee" stroke="#2f6f55"/>
+    <circle cx="738" cy="148" r="4.2" fill="#f7f4ee" stroke="#2b5f8a"/>
+    <circle cx="738" cy="216" r="4.2" fill="#f7f4ee" stroke="#2b5f8a"/>
+    <circle cx="1094" cy="106" r="4.2" fill="#f7f4ee" stroke="#2f6f55"/>
+    <circle cx="1084" cy="146" r="4.2" fill="#f7f4ee" stroke="#2b5f8a"/>
+    <circle cx="1094" cy="186" r="4.2" fill="#f7f4ee" stroke="#a35d14"/>
+  </g>
+
+  <!-- Central IC Package -->
+  <g>
+    <!-- Pins top/bottom -->
+    <g fill="#2f6f55" opacity="0.75">
+      <rect x="902" y="88" width="6" height="8" rx="1"/>
+      <rect x="920" y="88" width="6" height="8" rx="1"/>
+      <rect x="938" y="88" width="6" height="8" rx="1"/>
+      <rect x="956" y="88" width="6" height="8" rx="1"/>
+      <rect x="974" y="88" width="6" height="8" rx="1"/>
+      <rect x="992" y="88" width="6" height="8" rx="1"/>
+
+      <rect x="902" y="200" width="6" height="8" rx="1"/>
+      <rect x="920" y="200" width="6" height="8" rx="1"/>
+      <rect x="938" y="200" width="6" height="8" rx="1"/>
+      <rect x="956" y="200" width="6" height="8" rx="1"/>
+      <rect x="974" y="200" width="6" height="8" rx="1"/>
+      <rect x="992" y="200" width="6" height="8" rx="1"/>
+    </g>
+    <rect x="886" y="96" width="128" height="104" rx="10" fill="#1e2421" stroke="#2f6f55" stroke-width="2"/>
+    <circle cx="900" cy="110" r="3" fill="#a35d14"/>
+    <text x="950" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#e8efe9">AGENT + SILICON</text>
+    <text x="950" y="157" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9bd0b8">APQ8096 / ESP32</text>
+    <text x="950" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#9fb0a6">RUST · GO · PY · TS</text>
+  </g>
+
+  <!-- Right-Bottom Silkscreen Readout -->
+  <text x="740" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#525d55">
+    INIT: C64 BASIC  |  MODE: HANDS IN THE SYSTEM  |  STAT: GOING BRRRR
+  </text>
+
+  <!-- Left Content Column (x = 46 .. 692) -->
+  <!-- Top eyebrow pill -->
+  <rect x="46" y="34" width="320" height="28" rx="14" fill="#e3efe9" stroke="#bfd9cc" stroke-width="1"/>
+  <text x="206" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#2f6f55">
+    HARDWARE RECLAIMER · BUILDER · FIXER
+  </text>
+
+  <!-- Main Headline -->
+  <text x="46" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="34" font-weight="800" fill="#1d231f" letter-spacing="-0.6">
+    NotADevIAmaMeatPopsicle
+  </text>
+
+  <!-- Subtitle -->
+  <text x="46" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="16.5" font-weight="600" fill="#525d55">
+    Agentic Systems · Hardware Reclaiming · Local-First Software
+  </text>
+
+  <!-- Motto line -->
+  <text x="46" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#2b5f8a">
+    "Understand the system, do the work, get the output."   tldr; I make tech go brrrr
+  </text>
+
+  <!-- Bottom Specialty Pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="12" font-weight="600">
+    <rect x="46" y="196" width="164" height="30" rx="8" fill="#ffffff" stroke="#ddd6c8"/>
+    <text x="128" y="215" text-anchor="middle" fill="#2f6f55">Agentic Orchestration</text>
+
+    <rect x="220" y="196" width="168" height="30" rx="8" fill="#ffffff" stroke="#ddd6c8"/>
+    <text x="304" y="215" text-anchor="middle" fill="#2b5f8a">Linux &amp; Android Ports</text>
+
+    <rect x="398" y="196" width="146" height="30" rx="8" fill="#ffffff" stroke="#ddd6c8"/>
+    <text x="471" y="215" text-anchor="middle" fill="#a35d14">Local-First Tools</text>
+
+    <rect x="554" y="196" width="140" height="30" rx="8" fill="#ffffff" stroke="#ddd6c8"/>
+    <text x="624" y="215" text-anchor="middle" fill="#1d231f">The Fixer Mindset</text>
+  </g>
+</svg>
