@@ -9,8 +9,8 @@
 <br/><br/>
 
 <p>
-  <a href="https://notadeviamameatpopsicle.github.io/Solstice-Pod-Hub/"><img src="https://img.shields.io/badge/Solstice_Pod_Hub-Live_Site-2f6f55?style=for-the-badge" alt="Solstice Pod Hub"></a>
-  <a href="https://github.com/NotADevIAmaMeatPopsicle/Pod-Patcher/releases/latest"><img src="https://img.shields.io/badge/Pod_Patcher-v0.2.2-a35d14?style=for-the-badge&logo=rust&logoColor=white" alt="Pod Patcher"></a>
+  <a href="https://notadeviamameatpopsicle.github.io/OpenPod-Hub/"><img src="https://img.shields.io/badge/OpenPod_Hub-Live_Site-2f6f55?style=for-the-badge" alt="OpenPod Hub"></a>
+  <a href="https://github.com/NotADevIAmaMeatPopsicle/OpenPod-Patcher/releases/latest"><img src="https://img.shields.io/badge/OpenPod_Patcher-v0.2.2-a35d14?style=for-the-badge&logo=rust&logoColor=white" alt="OpenPod Patcher"></a>
   <a href="https://github.com/NotADevIAmaMeatPopsicle/Echo-Assistant"><img src="https://img.shields.io/badge/Echo_Assistant-ESP32--S3-2f6f55?style=for-the-badge" alt="Echo Assistant"></a>
   <a href="https://github.com/NotADevIAmaMeatPopsicle/YouAndEye"><img src="https://img.shields.io/badge/YouAndEye-ESP32_MCP-2b5f8a?style=for-the-badge" alt="YouAndEye"></a>
 </p>
@@ -34,7 +34,7 @@ I generally learn best when I get my hands directly into a system and get to und
 
 | Project | Stack | What it does |
 | --- | --- | --- |
-| **[Solstice Pod Gen3 (`SP8096`) Suite](https://notadeviamameatpopsicle.github.io/Solstice-Pod-Hub/)** | `Rust` · `Go` · `Java` · `Linux 6.12` · `Android 15` | Turning surplus Mersive Solstice Pod Gen3 (`APQ8096`) conference boxes into 4K Android 15 TV boxes, wireless presentation rooms, Mainline Linux `6.12` workstations (with live `TC358840` 1080p60 + stereo HDMI-IN capture), and 5-Pod PoE+ clusters across **[Solstice-Pod-Hub](https://notadeviamameatpopsicle.github.io/Solstice-Pod-Hub/)**, **[Pod-Patcher](https://github.com/NotADevIAmaMeatPopsicle/Pod-Patcher)** (`v0.2.2`), **[Solstice-Pod-Android](https://github.com/NotADevIAmaMeatPopsicle/Solstice-Pod-Android)** (`v0.2.0`), **[Solstice-Pod-Linux](https://github.com/NotADevIAmaMeatPopsicle/Solstice-Pod-Linux)** (`linux-v0.1.1`), and **[OpenPod](https://github.com/NotADevIAmaMeatPopsicle/OpenPod)** (`v1.0.0` Android TV APK). |
+| **[OpenPod Suite (`SP8096`)](https://notadeviamameatpopsicle.github.io/OpenPod-Hub/)** | `Rust` · `Go` · `Java` · `Linux 6.12` · `Android 15` | Turning surplus Mersive Solstice Pod Gen3 (`APQ8096`) conference boxes into 4K Android 15 TV boxes, wireless presentation rooms, Mainline Linux `6.12` workstations (with live `TC358840` 1080p60 + stereo HDMI-IN capture), and 5-Pod PoE+ clusters across **[OpenPod Hub](https://notadeviamameatpopsicle.github.io/OpenPod-Hub/)**, **[OpenPod Patcher](https://github.com/NotADevIAmaMeatPopsicle/OpenPod-Patcher)** (`v0.2.2`), **[OpenPod Android](https://github.com/NotADevIAmaMeatPopsicle/OpenPod-Android)** (`v0.2.0`), **[OpenPod Linux](https://github.com/NotADevIAmaMeatPopsicle/OpenPod-Linux)** (`linux-v0.1.1`), and **[OpenPod Conference](https://github.com/NotADevIAmaMeatPopsicle/OpenPod-Conference)** (`v1.0.0` Android TV APK). |
 | **[Echo-Assistant](https://github.com/NotADevIAmaMeatPopsicle/Echo-Assistant)** | `C` · `ESP32-S3` · `Raspberry Pi 4B` | Open-source round AMOLED smart speaker and touchscreen smart display with local speech, Home Assistant control, Spotify Connect, and a shared web workspace. |
 | **[YouAndEye](https://github.com/NotADevIAmaMeatPopsicle/YouAndEye)** | `ESP32` · `Python` · `MCP` | Dual-controller DIY physical face (IPS eyes + round AMOLED/OLED mouth) with a local MCP interface so AI agents can express real-time hardware states. |
 
